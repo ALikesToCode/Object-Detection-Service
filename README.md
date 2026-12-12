@@ -15,7 +15,7 @@ A modern microservice-based object detection system using YOLOv8 and Flask. The 
 
 ## Prerequisites
 
-- Python 3.9+
+- Python 3.10+
 - Docker and Docker Compose (for containerized deployment)
 - Git
 
